@@ -10,8 +10,8 @@ repositories {
 }
 
 dependencies {
-    implementation 'org.testng:testng:7.4.0'
-    implementation 'org.seleniumhq.selenium:selenium-java:3.141.59'
+    implementation 'org.seleniumhq.selenium:selenium-java:4.8.1'
+    implementation 'org.testng:testng:7.11.0'
 
     compileOnly 'org.projectlombok:lombok:1.18.28'
     annotationProcessor 'org.projectlombok:lombok:1.18.28'
@@ -20,12 +20,14 @@ dependencies {
 
     implementation 'io.rest-assured:rest-assured:4.5.1'
     testImplementation 'com.fasterxml.jackson.core:jackson-databind:2.15.2'
+
     implementation 'net.datafaker:datafaker:2.5.2'
 
     implementation 'io.appium:java-client:8.3.0'
 
     testImplementation 'org.slf4j:slf4j-simple:2.0.9'
 }
+
 test {
     useTestNG()
     jvmArgs(
